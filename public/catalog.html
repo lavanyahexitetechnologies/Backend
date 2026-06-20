@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalog — Animesh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="mark">Animesh</span>
+      <span class="sub">anime catalog</span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="catalog.html" class="active">Catalog</a>
+      <a href="catalog.html">Genres</a>
+      <a href="index.html#journey">Start journey</a>
+    </nav>
+  </div>
+</header>
+
+<section class="catalog-head">
+  <div class="wrap">
+    <div class="eyebrow">002 — the shelf</div>
+    <h1>Full catalog</h1>
+    <p>Twelve panels, four moods. Tap a tag to narrow the shelf — hover a panel to see it in colour.</p>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-chip is-active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="action">Action</button>
+      <button class="filter-chip" data-filter="fantasy">Fantasy</button>
+      <button class="filter-chip" data-filter="slice">Slice of Life</button>
+      <button class="filter-chip" data-filter="romance">Romance</button>
+      <button class="filter-chip" data-filter="mystery">Mystery</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <!-- cards are now rendered dynamically by script.js from the /api/anime endpoint -->
+  <div class="catalog-grid" id="catalogGrid">
+    <p style="color:var(--ink-soft); font-family:var(--mono); font-size:13px;">Loading catalog…</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="mark">Animesh</span>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+    </nav>
+    <span class="meta">Animesh — Where Every Anime Story Comes to Life. ✨</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

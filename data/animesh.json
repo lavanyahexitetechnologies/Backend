@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Naruto",
+    "genre": "action",
+    "episodes": "220",
+    "rating": 8.4,
+    "image": "images/naruto.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Demon Slayer",
+    "genre": "action",
+    "episodes": "44",
+    "rating": 8.7,
+    "image": "images/demon-slayer.jpg"
+  },
+  {
+    "id": 3,
+    "title": "One Piece",
+    "genre": "action",
+    "episodes": "1000+",
+    "rating": 8.9,
+    "image": "images/one-piece.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Attack on Titan",
+    "genre": "fantasy",
+    "episodes": "87",
+    "rating": 9,
+    "image": "images/attack-on-titan.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Jujutsu Kaisen",
+    "genre": "fantasy",
+    "episodes": "47",
+    "rating": 8.6,
+    "image": "images/jujutsu-kaisen.jpg"
+  },
+  {
+    "id": 6,
+    "title": "My Hero Academia",
+    "genre": "action",
+    "episodes": "159",
+    "rating": 8,
+    "image": "images/my-hero-academia.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Death Note",
+    "genre": "mystery",
+    "episodes": "37",
+    "rating": 9,
+    "image": "images/death-note.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Spy x Family",
+    "genre": "slice",
+    "episodes": "25",
+    "rating": 8.5,
+    "image": "images/spy-x-family.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "genre": "fantasy",
+    "episodes": "64",
+    "rating": 9.1,
+    "image": "images/fullmetal-alchemist.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Violet Evergarden",
+    "genre": "slice",
+    "episodes": "13",
+    "rating": 8.6,
+    "image": "images/violet-evergarden.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Your Lie in April",
+    "genre": "romance",
+    "episodes": "22",
+    "rating": 8.6,
+    "image": "images/your-lie-in-april.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Toradora!",
+    "genre": "romance",
+    "episodes": "25",
+    "rating": 8,
+    "image": "images/toradora.jpg"
+  }
+]
